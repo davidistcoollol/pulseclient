@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "pulseclient",
+	"version": "${version}",
+	"name": "PulseClient",
+	"description": "Lightweight performance client: adaptive Low-FPS mode, particle and entity throttling, block entity culling, smoother chunk loading.",
+	"authors": [
+		"PulseClient"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/pulseclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.pulseclient.client.PulseClientClient"
+		],
+		"modmenu": [
+			"dev.pulseclient.client.PulseModMenu"
+		],
+		"sodium:config_api_user": [
+			"dev.pulseclient.client.PulseSodiumConfig"
+		],
+		"preLaunch": [
+			"dev.pulseclient.client.PulsePreLaunch"
+		]
+	},
+	"mixins": [
+		{
+			"config": "pulseclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"sodium": "*"
+	}
+}

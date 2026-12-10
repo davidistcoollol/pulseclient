@@ -1,0 +1,52 @@
+name: Bug report
+description: Something crashes, looks wrong or does not work.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: PulseClient version
+      description: Shown in Mod Menu and in the update log.
+      placeholder: "0.10.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - Full modpack (.mrpack), no changes
+        - Full modpack (.mrpack), with mods added or removed
+        - Only the PulseClient jar in my own setup
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen too?
+      placeholder: |
+        1. Open a world
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods you added or removed
+      description: Leave empty if you use the unchanged modpack.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Drag logs/latest.log or the newest file from crash-reports/ into this box. Logs can contain your player name and server addresses, so check them first.
+  - type: input
+    id: pc
+    attributes:
+      label: PC
+      placeholder: "i5-8350U, Intel UHD 620, 8 GB RAM, Windows 11"

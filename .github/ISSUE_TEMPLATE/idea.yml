@@ -1,0 +1,19 @@
+name: Idea
+description: Suggest an optimization, a setting or a small feature.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: PulseClient stays small and focused on performance. Cheats and autoclickers will not be added.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it improve?
+    validations:
+      required: true

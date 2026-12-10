@@ -1,0 +1,43 @@
+name: Performance problem
+description: Low FPS, stutters or high memory use.
+labels: ["performance"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: PulseClient version
+      placeholder: "0.10.2"
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: PC
+      description: CPU, graphics card, RAM and operating system. For laptops, also say if it was plugged in.
+      placeholder: "i5-8350U, Intel UHD 620, 8 GB RAM, Windows 11, plugged in"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: When does it happen?
+      placeholder: Flying in singleplayer, big mob farm, after 30 minutes, ...
+    validations:
+      required: true
+  - type: textarea
+    id: bench
+    attributes:
+      label: Benchmark result
+      description: Wait 2 minutes in the world, run "/pulse bench 60" at the slow spot and paste the last line of config/pulseclient-bench.txt.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods you added or removed
+      description: Leave empty if you use the unchanged modpack.
+  - type: input
+    id: java
+    attributes:
+      label: Memory and Java arguments
+      placeholder: "2 GB, default arguments"

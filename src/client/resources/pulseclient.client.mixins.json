@@ -1,0 +1,26 @@
+{
+	"required": true,
+	"package": "dev.pulseclient.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ParticleEngineMixin",
+		"EntityRenderDispatcherMixin",
+		"BlockEntityRenderDispatcherMixin",
+		"ChunkBatchSizeCalculatorMixin",
+		"ItemEntityRendererMixin",
+		"SoundManagerMixin",
+		"ClientLevelWeatherMixin",
+		"MinecraftFrameMixin",
+		"LivingEntityRenderStateMixin",
+		"LivingEntityRendererMixin",
+		"ItemFrameRendererMixin",
+		"CloudRendererMixin",
+		"EntityRendererNameTagMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
