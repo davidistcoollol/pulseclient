@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/logo.svg" width="140" alt="PulseClient logo"></p>
+
 # PulseClient
 
 A lightweight performance mod for Minecraft Java (Fabric, 26.3), made for weak laptops.

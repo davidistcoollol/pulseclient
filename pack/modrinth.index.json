@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.11.0",
+  "versionId": "0.11.1",
   "name": "PulseClient",
   "summary": "Leichter Performance-Client",
   "files": [

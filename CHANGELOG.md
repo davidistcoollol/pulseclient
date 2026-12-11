@@ -1,5 +1,8 @@
 # PulseClient Update Log
 
+## 0.11.1
+- New: PulseClient has a logo. You can see it in Mod Menu and next to the PulseClient pages in Video Settings.
+
 ## 0.11.0
 - Fixed: with a 30 or 60 FPS limit, Low-FPS mode could turn on for no reason or never turn off again. It now takes your FPS limit and your screen's refresh rate into account.
 - Fixed: Low-FPS mode turned on while you were AFK, because Minecraft lowers the FPS then.

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs><clipPath id="hlogo"><polygon points="256,20 460.4,138 460.4,374 256,492 51.6,374 51.6,138"/></clipPath>
+<mask id="mlogo" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><polyline points="-40,272 158,272 212,148 292,372 340,272 560,272" fill="none" stroke="#000" stroke-width="34" stroke-linejoin="miter" stroke-miterlimit="10"/></mask></defs>
+<g clip-path="url(#hlogo)" mask="url(#mlogo)"><rect width="512" height="512" fill="#C9283E"/><polygon points="-40,272 158,272 212,148 292,372 340,272 560,272 560,-40 -40,-40" fill="#FF5A5F"/></g></svg>

@@ -186,6 +186,7 @@ public class PulseSodiumConfig implements ConfigEntryPoint {
 		// One page per area, listed under "PulseClient" in the Video Settings sidebar (like MoreCulling or Sodium Extra).
 		builder.registerOwnModOptions()
 			.setName("PulseClient")
+			.setNonTintedIcon(id("textures/settings_icon.png"))
 			.addPage(page(builder, "Low-FPS Mode", adaptive))
 			.addPage(page(builder, "Block Entities", blockEntities))
 			.addPage(page(builder, "Entities", mobs, frames, items, nameTags))
