@@ -4,6 +4,7 @@ import dev.pulseclient.PulseClient;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
+import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 
 import java.io.IOException;
@@ -200,6 +201,41 @@ public final class PulseBenchmark {
 		} catch (IOException e) {
 			PulseClient.LOGGER.warn("Could not write {}", RESULTS, e);
 		}
+		offerCopy(line.trim());
+	}
+
+	/** Puts a clickable "copy" message into chat. Reading the hardware names can take a moment, so not on the render thread. */
+	private static void offerCopy(String line) {
+		String gpu = PulseSystemInfo.gpu();
+		Thread.ofPlatform().daemon().name("PulseClient system info").start(() -> {
+			String text = shareText(line, gpu);
+			Minecraft.getInstance().execute(() -> say(Component.literal("[Click here to copy the result with your PC specs]")
+				.withStyle(style -> style.withColor(ChatFormatting.GREEN).withUnderlined(true)
+					.withClickEvent(new ClickEvent.CopyToClipboard(text)))));
+		});
+	}
+
+	/** Last saved result as text for Discord or GitHub, or null if there is none. Render thread only. */
+	static String lastResultForSharing() {
+		String line = lastResult();
+		return line == null ? null : shareText(line, PulseSystemInfo.gpu());
+	}
+
+	static String lastResult() {
+		if (!Files.exists(RESULTS)) return null;
+		try {
+			return Files.readAllLines(RESULTS).stream().map(String::trim).filter(l -> !l.isEmpty())
+				.reduce((first, second) -> second).orElse(null);
+		} catch (IOException e) {
+			PulseClient.LOGGER.warn("Could not read {}", RESULTS, e);
+			return null;
+		}
+	}
+
+	private static String shareText(String line, String gpu) {
+		String readable = line.replace(" | avg ", "\navg ").replace(" | RAM avg", "\nRAM avg")
+			.replace(" | Stutters:", "\nStutters:").replace(" | Singleplayer server:", "\nSingleplayer server:");
+		return "```\n" + readable + "\n\nGPU: " + gpu + "\n" + PulseSystemInfo.cpuAndRam() + "\n```";
 	}
 
 	/** Short plain-language hint about where the stutters most likely come from. */

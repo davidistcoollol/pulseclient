@@ -18,6 +18,8 @@ public class PulseClientClient implements ClientModInitializer {
 		ClientTickEvents.END_CLIENT_TICK.register(PulseRecorder::onTick);
 		PulseAutoBench.init();
 		ClientTickEvents.END_CLIENT_TICK.register(PulseAutoBench::onTick);
+		PulseKeys.register();
+		ClientTickEvents.END_CLIENT_TICK.register(PulseKeys::onTick);
 		PulseCommands.register();
 		PulseClient.LOGGER.info("PulseClient loaded (adaptive mode: {})", PulseConfig.get().adaptiveEnabled ? "on" : "off");
 	}

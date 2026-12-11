@@ -51,8 +51,23 @@ public class PulseMenuScreen extends Screen {
 		}).width(220).tooltip(Tooltip.create(Component.literal(
 			"Puts every PulseClient setting back to its default, including World Generation Threads (restart needed for that one)."))).build());
 
-		column.addChild(Button.builder(Component.literal("Update Log"),
-			b -> minecraft.gui.setScreen(new PulseChangelogScreen(this))).width(220).build());
+		// One row for both, so everything also fits into small windows.
+		LinearLayout row = column.addChild(LinearLayout.horizontal().spacing(4));
+		row.addChild(Button.builder(Component.literal("Update Log"),
+			b -> minecraft.gui.setScreen(new PulseChangelogScreen(this))).width(108).build());
+
+		Button copy = Button.builder(Component.literal("Copy Benchmark"), b -> {
+			String text = PulseBenchmark.lastResultForSharing();
+			if (text != null) minecraft.keyboardHandler.setClipboard(text);
+			status = text != null ? Component.literal("Copied! Paste it with Ctrl+V.").withStyle(ChatFormatting.GREEN)
+				: Component.literal("No benchmark result found.").withStyle(ChatFormatting.YELLOW);
+			rebuildWidgets();
+		}).width(108).build();
+		copy.active = PulseBenchmark.lastResult() != null;
+		copy.setTooltip(Tooltip.create(Component.literal(copy.active
+			? "Copies your last /pulse bench result with your CPU, graphics card and RAM, ready to paste into Discord."
+			: "No result yet. Join a world and run /pulse bench 60 first.")));
+		row.addChild(copy);
 
 		if (status != null) column.addChild(new StringWidget(status, font));
 

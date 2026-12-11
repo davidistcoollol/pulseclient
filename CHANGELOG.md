@@ -1,5 +1,10 @@
 # PulseClient Update Log
 
+## 0.12.0
+- New: a key to keep Low-FPS mode on, for example before a big explosion. Default: H. Press it again to go back to automatic. You can change it in Controls > PulseClient. It resets when you leave the world.
+- New: after /pulse bench, click the green chat message to copy the result together with your CPU, graphics card and RAM.
+- New: "Copy Benchmark" button in the PulseClient menu. Nothing is uploaded, the text only goes to your clipboard.
+
 ## 0.11.1
 - New: PulseClient has a logo. You can see it in Mod Menu and next to the PulseClient pages in Video Settings.
 

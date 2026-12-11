@@ -30,7 +30,7 @@ public class PulseSodiumConfig implements ConfigEntryPoint {
 		var adaptive = builder.createOptionGroup()
 			.setName(Component.literal("Adaptive Low-FPS Mode"))
 			.addOption(bool(builder, "adaptive_enabled", "Low-FPS Mode",
-				"Automatically lowers particles, entities and block entities when your FPS drop, and restores them when FPS recover.",
+				"Automatically lowers particles, entities and block entities when your FPS drop, and restores them when FPS recover. With the key in Controls > PulseClient (default: H) you can also keep it on, for example before a big explosion.",
 				DEFAULTS.adaptiveEnabled, v -> cfg.adaptiveEnabled = v, () -> cfg.adaptiveEnabled, OptionImpact.HIGH))
 			.addOption(integer(builder, "enter_low_fps", "Turn On Below",
 				"Low-FPS mode turns on when the average FPS fall below this value.",

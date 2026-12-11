@@ -38,7 +38,7 @@ public final class PulseCommands {
 						})))
 				.then(literal("lowfps").executes(ctx -> {
 					ctx.getSource().sendFeedback(Component.literal("[PulseClient] Low-FPS mode is "
-						+ (PulsePerformanceManager.isLowFps() ? "ON" : "OFF")));
+						+ (PulsePerformanceManager.isForced() ? "ON (by key)" : PulsePerformanceManager.isLowFps() ? "ON" : "OFF")));
 					return 1;
 				}))));
 	}

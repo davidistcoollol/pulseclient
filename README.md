@@ -20,9 +20,10 @@ sounds, and lag spikes while chunks load. No cheats, no autoclicker.
 - **Particles and sounds**: per-type particle cap and a same-sound limiter, so big farms and TNT
   do not flood the game. Lighter rain splashes.
 - **Smoother chunk loading**: fewer chunks requested per tick, so flying causes fewer spikes.
+- **Low-FPS key** (default H): keeps Low-FPS mode on until you press it again.
 - **Presets**: Laptop, Balanced (default) and Quality, plus "Reset All to Defaults".
 - **Tools**: `/pulse bench [seconds]` measures FPS, 1% and 0.1% lows, stutters, GC pauses and
-  singleplayer server load. `/pulse record [seconds]` saves a Java Flight Recorder profile.
+  singleplayer server load; one click copies the result with your PC specs. `/pulse record [seconds]` saves a Java Flight Recorder profile.
   Nothing is uploaded.
 
 All options are in **Video Settings > PulseClient** (Sodium), split into pages.
@@ -61,6 +62,11 @@ when the window starts without focus.
 ## Update log
 
 See [CHANGELOG.md](CHANGELOG.md).
+
+## Feedback
+
+Bug reports, performance problems and ideas are welcome as [issues](../../issues/new/choose).
+Pull requests are not accepted at the moment.
 
 ## License
 

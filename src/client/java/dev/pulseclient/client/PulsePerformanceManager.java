@@ -17,6 +17,7 @@ public final class PulsePerformanceManager {
 	private static int tickCounter;
 	private static int secondsInLowMode;
 	private static volatile boolean lowFps;
+	private static volatile boolean forced;
 	private static Object lastLevel;
 	private static int warmupSeconds;
 	private static int secondsSinceLowEnded = Integer.MAX_VALUE;
@@ -25,7 +26,21 @@ public final class PulsePerformanceManager {
 	private PulsePerformanceManager() {}
 
 	public static boolean isLowFps() {
-		return lowFps;
+		return forced || lowFps;
+	}
+
+	/** True while the player keeps Low-FPS mode on with the key. */
+	static boolean isForced() {
+		return forced;
+	}
+
+	/** Switches between "always on" and automatic. Returns the new state. */
+	static boolean toggleForced() {
+		forced = !forced;
+		// Start the automatic mode fresh, with FPS measured from now on.
+		reset();
+		PulseClient.LOGGER.info("Low-FPS mode {}", forced ? "forced on by key" : "back to automatic");
+		return forced;
 	}
 
 	static void onClientTick(Minecraft client) {
@@ -42,6 +57,7 @@ public final class PulsePerformanceManager {
 			warmupSeconds = cfg.warmupSeconds;
 			reset();
 		}
+		if (client.level == null) forced = false; // only for the current world or server
 		if (!cfg.adaptiveEnabled || client.level == null) {
 			reset();
 			return;
@@ -51,6 +67,10 @@ public final class PulsePerformanceManager {
 		var limiter = client.getFramerateLimitTracker();
 		if (client.isPaused() || client.gui.screen() != null || !client.isWindowActive()
 			|| limiter.getThrottleReason() != FramerateLimitTracker.FramerateThrottleReason.NONE) {
+			sampleCount = 0;
+			return;
+		}
+		if (forced) { // nothing to decide, and these FPS say nothing about normal mode
 			sampleCount = 0;
 			return;
 		}
