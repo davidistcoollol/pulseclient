@@ -1,7 +1,7 @@
 """Unattended A/B test of mods: for each setup, enable/disable jars, launch Prism into the
 test world, let PulseClient 0.10.2+ run its auto benchmark, wait until the game closes.
 Results are appended (with a label) to config/pulseclient-bench.txt."""
-import os, subprocess, sys, time, glob, shutil
+import ctypes, os, subprocess, sys, time, glob, shutil
 
 INSTANCE = "PerfClient-0.1.0"
 SNAPSHOT_WORLD = "New World"
@@ -34,6 +34,8 @@ SETUPS = [
 EXTRA = {
     "window": ([], {"fullscreen": "false"}),
     "fullscreen": ([], {"fullscreen": "true"}),
+    "opengl": ([], {"preferredGraphicsBackend": '"opengl"'}),
+    "vulkan": ([], {"preferredGraphicsBackend": '"vulkan"'}),
 }
 
 
@@ -116,6 +118,8 @@ if __name__ == "__main__":
     only = sys.argv[1:]
     if game_running():
         sys.exit("A Java game is already running, close it first")
+    # keep the display on (it turns off after 5 minutes and the game then renders differently)
+    ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001 | 0x00000002)
     if only and all(name in EXTRA for name in only):
         for name in only:
             mods, opts = EXTRA[name]

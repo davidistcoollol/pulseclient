@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.12.0",
+  "versionId": "0.12.1",
   "name": "PulseClient",
-  "summary": "Leichter Performance-Client",
+  "summary": "Lightweight performance client",
   "files": [
     {
       "path": "mods/fabric-api-0.169.0+26.3.jar",
@@ -21,34 +21,34 @@
       "fileSize": 1830910
     },
     {
-      "path": "mods/sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+      "path": "mods/sodium-fabric-0.9.4+mc26.3.jar",
       "hashes": {
-        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81",
-        "sha512": "cddda6106e8bffe38497b8da399d21f5d698e339a4485bc80147ccd94db74eb711106ee82e2483947d3343c835597f20d58088433fffc98acc15ce6b6beb3ad7"
+        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72",
+        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/AANobbMI/versions/B2hHu7Uv/sodium-fabric-0.9.4-beta.2%2Bmc26.3.jar"
+        "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
       ],
-      "fileSize": 1917754
+      "fileSize": 1918734
     },
     {
-      "path": "mods/lithium-fabric-0.26.4+mc26.3.jar",
+      "path": "mods/lithium-fabric-0.26.6+mc26.3.jar",
       "hashes": {
-        "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
-        "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85"
+        "sha1": "c76412bbfb645652ca53e5d44c9419b431f18cd0",
+        "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar"
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar"
       ],
-      "fileSize": 921530
+      "fileSize": 924614
     },
     {
       "path": "mods/ferritecore-9.0.0-fabric.jar",
@@ -81,79 +81,79 @@
       "fileSize": 99586
     },
     {
-      "path": "mods/entityculling-fabric-1.12.2-mc26.3.jar",
+      "path": "mods/entityculling-fabric-1.12.3-mc26.3.jar",
       "hashes": {
-        "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11",
-        "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c"
+        "sha1": "c16a0d4d72857fe7a19dafc9aea51421d0ebe06d",
+        "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar"
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar"
       ],
-      "fileSize": 1522839
+      "fileSize": 1525400
     },
     {
-      "path": "mods/sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
+      "path": "mods/sodium-extra-fabric-0.9.7+mc26.3.jar",
       "hashes": {
-        "sha1": "36559611e726a886aa4391c922cbc609d0935bdd",
-        "sha512": "4e30a617603c9ca321f1913d7658890ab6096fd034777be2a4c7ab5c26fc9c4b2f6a7601dbc283b05a88f6484a694fd88a11c0360c220410bbb625a0034ec053"
+        "sha1": "222c261b80f40b0cd7ebbcda2077fd3ccc87169e",
+        "sha512": "2cd810b93308e3bf9e52276131315d2a887c1c7bf4767581c58e37863171794e67a48d4eb097b21a310ecd93ab544b32ecda1ac5438b0fc1c33ffa2a40fbb0fc"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/PtjYWJkn/versions/9bFF8JOV/sodium-extra-fabric-0.9.7-beta.2%2Bmc26.3.jar"
+        "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar"
       ],
-      "fileSize": 483062
+      "fileSize": 483057
     },
     {
-      "path": "mods/reeses-sodium-options-fabric-2.2.7-beta.2+mc26.3.jar",
+      "path": "mods/reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
       "hashes": {
-        "sha1": "3bf30ba2ad563fbf3625537fdf59745be74acd96",
-        "sha512": "b64a56ce6411be4290ce3ddee7cb8a898f1ab4003ce78b329239d39d0e38ce118b006875b4af0f158d95d26d64692ff1fa9be0ad4e009ed167334efb8644b8a7"
+        "sha1": "cab85f9954218be80ac8e79f4c3820ba04954ba4",
+        "sha512": "06b52e1227c9ba98c99675aa499a74e327017283a5dbac2a45fe3c38b603dac24aa3593902181c5fd86f26c4c83733db740a7b616d13bcfb40ba7226366d60c6"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/Bh37bMuy/versions/TQxm7PK0/reeses-sodium-options-fabric-2.2.7-beta.2%2Bmc26.3.jar"
+        "https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar"
       ],
-      "fileSize": 265961
+      "fileSize": 269171
     },
     {
-      "path": "mods/dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
+      "path": "mods/dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar",
       "hashes": {
-        "sha1": "a4860c9480f0ce1a468e1e4c254214b1f97e19b3",
-        "sha512": "7976d11411babfa3ac0c38898f26ee6192f22a4f595b637eeae3cc5185f326c0e4b9fd7d00b3d7e8d020dd861295f0df52f9a9d7c67e88946d0ba9fff4a9f894"
+        "sha1": "dd0536ac827ea64e78748551a753f20a390d214c",
+        "sha512": "5f4c2ad222475af55b0607c866b0f71bb9cb5d6a1f374245f068b7e35ba29296ca4a78e45c885472e7d598144e01d673475d3aa1e297ad675f22f7235172a43b"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Jwq069rR/dynamic-fps-3.11.10%2Bminecraft-26.3.0-fabric.jar"
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar"
       ],
-      "fileSize": 189474
+      "fileSize": 189665
     },
     {
-      "path": "mods/modmenu-21.0.2.jar",
+      "path": "mods/modmenu-21.0.3.jar",
       "hashes": {
-        "sha1": "6c28c979161e173bf4225acf61c9d67813e02402",
-        "sha512": "981670d772d33c463f817d7c93b2197ff3aad482a891795c12ce1d58f9415df436844f6ac8ebad48c15ec450e52c35964dd303aef8bcd53ff773104e0760688d"
+        "sha1": "fbab367242194b331a0b143e668a4bd6a0e30278",
+        "sha512": "571e6426c5b1c1ef948a7d98d42a57c24db115ac95ee9da9cab6a48cd153687fd51d248565ab501b6b042a6fbb436ee362b647a1adac887313f0c36492b6005b"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/mOgUt4GM/versions/Gu63yAGP/modmenu-21.0.2.jar"
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar"
       ],
-      "fileSize": 864098
+      "fileSize": 864145
     },
     {
       "path": "mods/moreculling-fabric-26.3-1.9.2.jar",
@@ -171,19 +171,19 @@
       "fileSize": 297119
     },
     {
-      "path": "mods/BadOptimizations-3.0.1-26.1-4.jar",
+      "path": "mods/BadOptimizations-3.0.2-26.1-4.jar",
       "hashes": {
-        "sha1": "709abbafb29a26a1e5672c286e0bcd27df046e28",
-        "sha512": "e3a467a36337421a54a94c6eee8fcde6a833ee25610861501bcf82742c82d5d1750b08d06d4b95152076e18adf1064cbad187be7c7928b761c0b8805a8cd6a86"
+        "sha1": "074b20e416206e11713fd98ede0e770bf3530146",
+        "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/g96Z4WVZ/versions/J0NMnnFn/BadOptimizations-3.0.1-26.1-4.jar"
+        "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar"
       ],
-      "fileSize": 76190
+      "fileSize": 75769
     },
     {
       "path": "mods/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
@@ -321,19 +321,19 @@
       "fileSize": 120517
     },
     {
-      "path": "mods/Chunky-Fabric-1.5.66.jar",
+      "path": "mods/Chunky-Fabric-1.5.116.jar",
       "hashes": {
-        "sha1": "f78eca46c3882ee637d3ba3982da217776f55fc7",
-        "sha512": "6f0323daa69d61bd3b3fbe9d8b713664d9b7c69182183f8dcff6362b43783639778a96e32215dbfd329588f06b60a5d93656dbb1d391c660db203482aa972d5e"
+        "sha1": "01d379fb671fbb58c74f9e622716b6e39a534cfe",
+        "sha512": "63d783de4a623302d058c246a9e4c73ad4272554283d97a2f6e3c0c9e6d65cf680f01922120846f4a0a5ef1d2650e43e26292c33d225651e0dc8c66f42a5a44e"
       },
       "env": {
         "client": "required",
         "server": "unsupported"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/fALzjamp/versions/86FKD9qx/Chunky-Fabric-1.5.66.jar"
+        "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar"
       ],
-      "fileSize": 442176
+      "fileSize": 450648
     },
     {
       "path": "mods/quick-pack-fabric-1.5.2+26.3.jar",

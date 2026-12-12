@@ -86,6 +86,8 @@ public final class PulseConfig {
 	public String lastPreset = "BALANCED";
 	/** Internal: last version whose update log was shown. */
 	public String lastSeenChangelogVersion = "";
+	/** Internal: the FPS limit was matched to the screen once (only if it was still vanilla's default). */
+	public boolean fpsLimitChecked = false;
 
 	public static PulseConfig get() {
 		return instance;

@@ -1,5 +1,9 @@
 # PulseClient Update Log
 
+## 0.12.1
+- New: on a fresh install, the FPS limit is set to your screen's refresh rate and VSync is turned off. Extra frames your screen cannot show only cost CPU and heat, and VSync adds input lag. If you changed these settings yourself, nothing is touched.
+- Updated the modpack: Sodium, Sodium Extra and Reese's Sodium Options are now stable releases. Also newer Lithium, EntityCulling, BadOptimizations, Dynamic FPS, Mod Menu and Chunky.
+
 ## 0.12.0
 - New: a key to keep Low-FPS mode on, for example before a big explosion. Default: H. Press it again to go back to automatic. You can change it in Controls > PulseClient. It resets when you leave the world.
 - New: after /pulse bench, click the green chat message to copy the result together with your CPU, graphics card and RAM.

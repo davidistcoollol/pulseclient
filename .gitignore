@@ -8,3 +8,4 @@ run/
 # Own jar is copied in by tools/build_pack.py
 pack/overrides/mods/pulseclient-*.jar
 *.mrpack
+__pycache__/
