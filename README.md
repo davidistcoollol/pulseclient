@@ -21,6 +21,8 @@ sounds, and lag spikes while chunks load. No cheats, no autoclicker.
   do not flood the game. Lighter rain splashes.
 - **Smoother chunk loading**: fewer chunks requested per tick, so flying causes fewer spikes.
 - **Low-FPS key** (default H): keeps Low-FPS mode on until you press it again.
+- **FPS limit**: on a fresh install the limit is set to your screen's refresh rate and VSync is
+  turned off. Settings you changed yourself are never touched.
 - **Presets**: Laptop, Balanced (default) and Quality, plus "Reset All to Defaults".
 - **Tools**: `/pulse bench [seconds]` measures FPS, 1% and 0.1% lows, stutters, GC pauses and
   singleplayer server load; one click copies the result with your PC specs. `/pulse record [seconds]` saves a Java Flight Recorder profile.
@@ -32,9 +34,10 @@ An in-game update log opens once after each update and from Mod Menu.
 ## Install
 
 1. Install Fabric Loader 0.20.1 or newer for Minecraft 26.3 (Java 25).
-2. Put these mods into the `mods` folder: Fabric API, Sodium `0.9.4-beta.2` (newer betas break
-   Sodium Extra and Reese's Sodium Options), and the PulseClient jar. Mod Menu is optional.
-3. Or import the full pack `PulseClient-x.y.z.mrpack` into Prism Launcher or the Modrinth App.
+2. Put these mods into the `mods` folder: Fabric API, Sodium `0.9.4` and the PulseClient jar.
+   Mod Menu is optional.
+3. Or, recommended: import the full pack `PulseClient-x.y.z.mrpack` from the
+   [releases](../../releases) into Prism Launcher or the Modrinth App.
 
 ### Recommended Java settings (4-core laptop, 8 GB RAM)
 
@@ -42,6 +45,13 @@ An in-game update log opens once after each update and from Mod Menu.
 - JVM arguments:
   `-XX:+UseCompactObjectHeaders -XX:+UseG1GC -XX:MaxGCPauseMillis=50 -XX:+UseStringDeduplication`
 - Tested and worse on this hardware: ZGC, `MaxGCPauseMillis=25`, fewer world-generation threads.
+
+## PulseClient Launcher (in development)
+
+A small launcher of its own is being built: sign in with your Microsoft account, pick a
+Minecraft version, press Play. It installs the official game and the PulseClient pack, keeps
+them up to date, and closes itself while you play so it uses no memory. It is not released yet;
+until then, use the pack with Prism Launcher or the Modrinth App.
 
 ## Build
 
