@@ -2,6 +2,7 @@
 
 ## 0.12.2
 - New: the Website and Issues buttons in Mod Menu now work for PulseClient. Found a bug? Click Issues to report it on GitHub.
+- Fixed: Mod Menu still showed "All Rights Reserved" instead of the PulseClient License.
 
 ## 0.12.1
 - New: on a fresh install, the FPS limit is set to your screen's refresh rate and VSync is turned off. Extra frames your screen cannot show only cost CPU and heat, and VSync adds input lag. If you changed these settings yourself, nothing is touched.

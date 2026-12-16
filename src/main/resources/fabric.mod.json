@@ -12,7 +12,7 @@
 		"issues": "https://github.com/davidistcoollol/pulseclient/issues",
 		"sources": "https://github.com/davidistcoollol/pulseclient"
 	},
-	"license": "All-Rights-Reserved",
+	"license": "PulseClient License",
 	"icon": "assets/pulseclient/icon.png",
 	"environment": "client",
 	"entrypoints": {
