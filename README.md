@@ -50,8 +50,11 @@ An in-game update log opens once after each update and from Mod Menu.
 
 A small launcher of its own is being built: sign in with your Microsoft account, pick a
 Minecraft version, press Play. It installs the official game and the PulseClient pack, keeps
-them up to date, and closes itself while you play so it uses no memory. It is not released yet;
-until then, use the pack with Prism Launcher or the Modrinth App.
+them up to date, and closes its window while you play to leave the memory to the game.
+
+Code and screenshots: **[pulseclient-launcher](https://github.com/davidistcoollol/pulseclient-launcher)**.
+There is no download yet: the launcher is waiting for Mojang's approval of its sign-in. Until then,
+use the pack with Prism Launcher or the Modrinth App.
 
 ## Build
 
