@@ -7,6 +7,11 @@
 	"authors": [
 		"PulseClient"
 	],
+	"contact": {
+		"homepage": "https://github.com/davidistcoollol/pulseclient",
+		"issues": "https://github.com/davidistcoollol/pulseclient/issues",
+		"sources": "https://github.com/davidistcoollol/pulseclient"
+	},
 	"license": "All-Rights-Reserved",
 	"icon": "assets/pulseclient/icon.png",
 	"environment": "client",
