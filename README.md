@@ -34,6 +34,7 @@ An in-game update log opens once after each update and from Mod Menu.
 ## Install
 
 1. Install Fabric Loader 0.20.1 or newer for Minecraft 26.3 (Java 25).
+   Quilt Loader 0.30.2 or newer works too, with the same files.
 2. Put these mods into the `mods` folder: Fabric API, Sodium `0.9.4` and the PulseClient jar.
    Mod Menu is optional.
 3. Or, recommended: import the full pack `PulseClient-x.y.z.mrpack` from the

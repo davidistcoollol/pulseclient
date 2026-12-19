@@ -1,5 +1,8 @@
 # PulseClient Update Log
 
+## 0.12.3
+- New: PulseClient now also runs with Quilt Loader. Use the same file as for Fabric, together with Fabric API.
+
 ## 0.12.2
 - New: the Website and Issues buttons in Mod Menu now work for PulseClient. Found a bug? Click Issues to report it on GitHub.
 - Fixed: Mod Menu still showed "All Rights Reserved" instead of the PulseClient License.
